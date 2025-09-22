@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'Inter', 'Times New Roman';
+}
+
+.social-profile {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    background-color: hsl(0, 0%, 12%);
+    padding-top: 30px;
+    padding-bottom: 20px;
+    border-radius: 12px;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-profile img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+}
+
+h1 {
+    color: hsl(0, 0%, 100%);
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.location {
+    color: hsl(75, 94%, 57%);
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.description {
+    color: hsl(0, 0%, 90%);
+    font-weight: 400;
+    font-size: 11px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+ul {
+    color: hsl(0, 0%, 100%);
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    width: 85%;
+    text-align: center;
+}
+
+ul li {
+    padding: 14px;
+    margin: 5px;
+    background-color: hsl(0, 0%, 20%);
+    font-weight: 600;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+ul li:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 20%);
+}
+
+ul li a {
+    width: fit-content;
+    height: fit-content;
+    text-decoration: none;
+    color: inherit;
+}
